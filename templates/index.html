@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CookSmart Recipes</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="recipes">
+
+<nav class="navbar">
+  <h2>CookSmart</h2>
+  <div class="nav-links">
+    <a href="/">Home</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Find Recipes</h1>
+
+  <form method="POST">
+    <input name="ingredients" placeholder="eg: egg, tomato, onion" required>
+    <button>Search</button>
+  </form>
+
+  <div class="grid">
+    {% for r in recipes %}
+    <div class="card">
+      <img src="{{ r.image }}" alt="recipe image">
+      <h3>{{ r.name }}</h3>
+      <p class="rating">⭐ {{ r.rating }}/5</p>
+
+      <div class="chips">
+        {% for ing in r.ingredients.split(",") %}
+          <span>{{ ing }}</span>
+        {% endfor %}
+      </div>
+
+      <button onclick="openModal('{{ r.name }}', `{{ r.instructions }}`)">View Recipe</button>
+      <button onclick="saveFavorite('{{ r.name }}')">❤️ Save</button>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">×</span>
+    <h2 id="modalTitle"></h2>
+    <pre id="modalText"></pre>
+  </div>
+</div>
+
+<script>
+function openModal(title, text) {
+  document.getElementById("modal").style.display = "flex";
+  document.getElementById("modalTitle").innerText = title;
+  document.getElementById("modalText").innerText = text;
+}
+
+function closeModal() {
+  document.getElementById("modal").style.display = "none";
+}
+
+function saveFavorite(name) {
+  let favs = JSON.parse(localStorage.getItem("favorites")) || [];
+  if (!favs.includes(name)) {
+    favs.push(name);
+    localStorage.setItem("favorites", JSON.stringify(favs));
+    alert("Saved to favorites");
+  }
+}
+</script>
+
+</body>
+</html>

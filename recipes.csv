@@ -1,0 +1,14 @@
+recipe_name,ingredients,additions,toppings,instructions,difficulty,time,nutrition,rating
+Pasta,"pasta,tomato,garlic,olive oil,salt","chili flakes,butter","cheese,basil","Boil pasta\nPrepare sauce\nMix pasta with sauce\nGarnish and serve","Easy","25 mins","Calories: 420 | Protein: 12g | Fat: 14g",4.5
+Omelette,"egg,onion,salt,oil","milk,pepper","cheese,coriander","Beat eggs\nCook onions\nAdd eggs\nFold and serve","Easy","10 mins","Calories: 250 | Protein: 14g | Fat: 18g",4.2
+Fried Rice,"rice,egg,soy sauce,oil,vegetables","garlic,pepper","spring onion","Cook rice\nStir fry veggies\nAdd rice and sauce\nToss well","Medium","30 mins","Calories: 480 | Protein: 16g | Fat: 15g",4.6
+Sandwich,"bread,butter,cheese","oregano,pepper","lettuce,tomato","Prepare bread\nAdd fillings\nGrill until crisp","Easy","15 mins","Calories: 320 | Protein: 10g | Fat: 12g",4.0
+Salad,"lettuce,tomato,cucumber","olive oil,lemon","nuts,cheese","Chop veggies\nPrepare dressing\nToss gently","Easy","12 mins","Calories: 180 | Protein: 6g | Fat: 8g",4.3
+Pancakes,"flour,milk,egg,sugar,butter","vanilla essence","honey,fruits","Prepare batter\nHeat pan\nCook pancakes","Medium","20 mins","Calories: 390 | Protein: 9g | Fat: 11g",4.4
+recipe_name,ingredients,additions,toppings,instructions,difficulty,time,nutrition,rating
+Pasta,"pasta,tomato,garlic,olive oil,salt","chili flakes,butter","cheese,basil","Boil pasta\nPrepare sauce\nMix pasta with sauce\nGarnish and serve","Easy","25 mins","Calories: 420 | Protein: 12g | Fat: 14g",4.5
+Omelette,"egg,onion,salt,oil","milk,pepper","cheese,coriander","Beat eggs\nCook onions\nAdd eggs\nFold and serve","Easy","10 mins","Calories: 250 | Protein: 14g | Fat: 18g",4.2
+Fried Rice,"rice,egg,soy sauce,oil,vegetables","garlic,pepper","spring onion","Cook rice\nStir fry veggies\nAdd rice and sauce\nToss well","Medium","30 mins","Calories: 480 | Protein: 16g | Fat: 15g",4.6
+Sandwich,"bread,butter,cheese","oregano,pepper","lettuce,tomato","Prepare bread\nAdd fillings\nGrill until crisp","Easy","15 mins","Calories: 320 | Protein: 10g | Fat: 12g",4.0
+Salad,"lettuce,tomato,cucumber","olive oil,lemon","nuts,cheese","Chop veggies\nPrepare dressing\nToss gently","Easy","12 mins","Calories: 180 | Protein: 6g | Fat: 8g",4.3
+Pancakes,"flour,milk,egg,sugar,butter","vanilla essence","honey,fruits","Prepare batter\nHeat pan\nCook pancakes","Medium","20 mins","Calories: 390 | Protein: 9g | Fat: 11g",4.4
